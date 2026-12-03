@@ -1,0 +1,6 @@
+bot/config.json
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+.venv/
