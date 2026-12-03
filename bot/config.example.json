@@ -1,0 +1,10 @@
+{
+  "api_id": 123456,
+  "api_hash": "PASTE_API_HASH_HERE",
+  "authorized_channels": [
+    "@channel_where_you_have_permission"
+  ],
+  "auto_comment": false,
+  "cooldown_seconds": 120,
+  "comment_template": "Интересная публикация. Какой вывод вы считаете здесь самым важным?"
+}
